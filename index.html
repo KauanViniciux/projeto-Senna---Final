@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ayrton Senna - Homenagem</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="container d-flex justify-content-between align-items-center py-4">
+            <img src="img/images (2).jfif" alt="Logo Ayrton Senna" class="nav-img" loading="lazy" />
+            <ul class="nav mt-3">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <!-- Seção Inicial -->
+        <section id="inicio" class="d-flex justify-content-between align-items-center mb-5">
+            <div class="col-md-6">
+                <h1 class="display-4 fst-italic fw-bold mb-4">Ayrton Senna - O Ícone do Automobilismo</h1>
+                <p class="lead mb-4">
+                    Ayrton Senna da Silva foi um dos maiores pilotos da Fórmula 1, conhecido por sua paixão, técnica e determinação.
+                </p>
+                <a href="#sobre" class="btn btn-lg fw-semibold">Saiba mais</a>
+            </div>
+            <div class="col-md-6 d-none d-md-block">
+                <img src="img/mclaren-usa-phoenix-ayrton-senna-wallpaper-preview.jpg" alt="Ayrton Senna pilotando" class="img-fluid rounded-4 shadow" loading="lazy" />
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" tabindex="0" class="mb-5">
+            <h2 class="mb-4 text-center">Quem foi Ayrton Senna?</h2>
+            <p>
+                Nascido em São Paulo em 1960, Senna se tornou tricampeão mundial de Fórmula 1 e um símbolo de coragem e talento no esporte.
+                Sua trajetória inspira fãs ao redor do mundo e seu legado vai muito além das pistas.
+            </p>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" tabindex="0" class="mb-5">
+            <h2 class="text-center mb-5">Galeria</h2>
+            <div class="row justify-content-center g-4">
+                <div class="col-md-4">
+                    <img src="img/1p7as0v1alnd1.jpeg" alt="Senna no pódio" loading="lazy" class="img-fluid rounded" />
+                </div>
+                <div class="col-md-4">
+                    <img src="img/" alt="Senna pilotando McLaren" loading="lazy" class="img-fluid rounded" />
+                </div>
+                <div class="col-md-4">
+                    <img src="img/3q7q53heatv21.jpg" alt="Assinatura Ayrton Senna" loading="lazy" class="img-fluid rounded" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" tabindex="0" class="mb-5">
+            <div class="container p-4 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-6 rounded-4 formulario p-4 shadow">
+                    <h2 class="mb-4 text-center">Entre em contato</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome completo" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Digite seu e-mail" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" class="form-control" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-lg">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Acompanhe o legado de Ayrton nas redes sociais:</p>
+        <a href="#" target="_blank" rel="noopener"><i class="bi bi-youtube"></i></a>
+        <a href="#" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a>
+        <a href="#" target="_blank" rel="noopener"><i class="bi bi-twitter"></i></a>
+        <p class="mt-3">Projeto educativo - Homenagem a Ayrton Senna. Sem fins comerciais.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
+<div id="acessibilidade" class="menu-acessibilidade"> 
+    <button id="botao-acessibilidade" class="btn btn-danger fw-bold rotacao-botao" aria-expanded="false">
+      <i class="bi bi-person-fill" aria-hidden="true"></i> Acessibilidade
+    </button>
+    <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+      <button id="aumentar-fonte" class="btn btn-danger fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+      <button id="diminuir-fonte" class="btn btn-danger fw-bold" aria-label="Diminuir o tamanho da fonte">A-</button>
+      <button id="alterna-contraste" class="btn btn-danger fw-bold" aria-label="Alternar contraste de cores">
+        <i class="bi bi-shield-fill" aria-hidden="true"></i>
+      </button>         
+    </div>
+  </div>
+  

@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+    --vermelho-senna: #E10600; /* Vermelho forte do Senna */
+    --preto-senna: #000000;
+    --branco-contraste: #FFFFFF;
+
+    --alto-contraste-fundo: var(--preto-senna);
+    --alto-contraste-texto: var(--branco-contraste);
+    --alto-contraste-link: var(--vermelho-senna);
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--preto-senna);
+    color: var(--branco-contraste);
+    margin: 0;
+}
+
+header {
+    background-color: var(--preto-senna);
+    border-bottom: 3px solid var(--vermelho-senna);
+    padding: 1rem 2rem;
+}
+
+.nav-link {
+    color: var(--branco-contraste);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--vermelho-senna);
+}
+
+section {
+    padding: 3rem 2rem;
+}
+
+/* Seção inicial */
+#inicio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+#inicio h1 {
+    color: var(--vermelho-senna);
+    font-family: 'Lemon', cursive;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#inicio p {
+    font-weight: 500;
+    color: var(--branco-contraste);
+}
+
+#inicio a.btn {
+    background-color: var(--vermelho-senna);
+    color: var(--branco-contraste);
+    border-radius: 30px;
+    padding: 1rem 2rem;
+    font-weight: 700;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+#inicio a.btn:hover {
+    background-color: #b40000;
+}
+
+#inicio img {
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 15px var(--vermelho-senna);
+}
+
+/* Sobre Ayrton Senna */
+#sobre {
+    max-width: 800px;
+    margin: 0 auto 5rem auto;
+    text-align: center;
+}
+
+#sobre h2 {
+    font-family: 'Lemon', cursive;
+    font-size: 2.5rem;
+    color: var(--vermelho-senna);
+    margin-bottom: 1rem;
+}
+
+#sobre p {
+    font-size: 1.1rem;
+    color: var(--branco-contraste);
+    line-height: 1.6;
+}
+
+/* Galeria */
+#galeria {
+    max-width: 960px;
+    margin: 0 auto 5rem auto;
+}
+
+#galeria h2 {
+    font-family: 'Lemon', cursive;
+    font-size: 2.5rem;
+    color: var(--vermelho-senna);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#galeria .img-fluid {
+    border-radius: 15px;
+    box-shadow: 0 0 15px var(--vermelho-senna);
+}
+
+/* Contato */
+#contato {
+    background-color: var(--preto-senna);
+    padding: 3rem 1rem;
+    color: var(--branco-contraste);
+}
+
+.formulario {
+    background-color: #111; /* tom um pouco mais claro para destacar */
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--vermelho-senna);
+    color: var(--branco-contraste);
+}
+
+.formulario label {
+    color: var(--vermelho-senna);
+    font-weight: 700;
+}
+
+.formulario input,
+.formulario textarea {
+    background-color: #222;
+    border: 1px solid var(--vermelho-senna);
+    color: var(--branco-contraste);
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: #bbb;
+}
+
+.formulario button {
+    background-color: var(--vermelho-senna);
+    color: var(--branco-contraste);
+    border: none;
+    padding: 1rem;
+    font-weight: 700;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: #b40000;
+}
+
+/* Footer */
+footer {
+    background-color: var(--preto-senna);
+    color: var(--branco-contraste);
+    padding: 2rem 1rem;
+    font-style: italic;
+    text-align: center;
+}
+
+footer i {
+    font-size: 1.5rem;
+    margin: 0 0.5rem;
+    color: var(--vermelho-senna);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+footer i:hover {
+    color: #b40000;
+}
+
+/* Acessibilidade - alto contraste */
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link {
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste a.btn,
+.alto-contraste .formulario button {
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo);
+}
+
+/* Remover sombra no modo alto contraste */
+.alto-contraste #inicio img,
+.alto-contraste #galeria .img-fluid {
+    box-shadow: none;
+}
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 1rem;
+    z-index: 1100;
+  }
+  
+  #botao-acessibilidade {
+    background-color: #D40000; /* vermelho Senna */
+    color: white;
+    border: 2px solid black;
+    border-radius: 5px;
+  }
+  
+  #botao-acessibilidade:hover {
+    background-color: #8B0000; /* vermelho escuro */
+    color: white;
+  }
+  
+  .opcoes-acessibilidade button {
+    background-color: #D40000;
+    color: white;
+    border: 2px solid black;
+    margin-bottom: 5px;
+    border-radius: 5px;
+  }
+  
+  .opcoes-acessibilidade button:hover {
+    background-color: #8B0000;
+    color: white;
+  }
+  
